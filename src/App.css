@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+.app {
+  min-height: 100vh;
+  padding: 50px 20px;
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+.light {
+  color: #172033;
+  background: radial-gradient(circle at 10% 20%, #dbeafe 0, transparent 30%),
+              radial-gradient(circle at 90% 80%, #e9d5ff 0, transparent 30%),
+              #f8fafc;
+}
+.dark {
+  color: #f8fafc;
+  background: radial-gradient(circle at 10% 20%, #312e81 0, transparent 30%),
+              radial-gradient(circle at 90% 80%, #164e63 0, transparent 30%),
+              #020617;
+}
+.main-card {
+  width: min(950px, 100%);
+  margin: auto;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.42);
+}
+.dark .main-card {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45);
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.title {
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+.dark .title {
+  color: #a5b4fc;
+}
+h1 {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed, #0891b2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.description {
+  max-width: 650px;
+  margin-top: 12px;
+  margin-bottom: 30px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #94a3b8;
+}
+.dark .description {
+  color: #94a3b8;
+}
+.theme-btn {
+  border: none;
+  outline: none;
+  padding: 13px 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0, 10px, 25px rgba(79, 70, 229, 0.3);
+  transition: all 0.3s ease;
+}
+.theme-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(79, 70, 229, 0.4);
+}
+.component {
+  position: relative;
+  margin-top: 22px;
+  border-radius: 22px;
+  padding: 28px;
+  overflow: hidden;          
+}
+.component::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  right: -40px;
+  top: -40px;
+  background: rgba(255, 255, 255, 0.2);
+}
+.component:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.12);
+}
+.component-one {
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  border: 1px solid #bfdbfe;
+}
+.dark .component-one {
+  background: linear-gradient(135deg, #172554, #1e3a8a);
+  border: 1px solid #1e40af;
+}
+.component-two {
+  background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+  border: 1px solid #ddd6fe;
+}
+.dark .component-two {
+  background: linear-gradient(135deg, #2e1065, #4c1d95);
+  border: 1px solid #6d28d9;
+}
+.component-three {
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  border: 1px solid #a7f3d0;
+}
+.dark .component-three {
+  background: linear-gradient(135deg, #052e16, #14532d);
+  border: 1px solid #166534;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 30px;
+  margin-bottom: 15px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+.dark .badge {
+  background: rgba(225, 255, 255, 0.12);
+  color: #c4b5fb;
+}
+.component h2 {
+  font-size: 21px;
+  margin-bottom: 9px;
+  font-weight: 700;
+}
+.component p {
+  font-size: 14px;
+  line-height: 1.7;
+  opacity: 0.7;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  margin: 15px 0;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: rgba(225, 255, 255, 0.6);
+}
+.dark .status {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 700px) {
+  .app {
+    padding: 25px 14px;
+  }
+  .main-card {
+    padding: 25px 18px;
+    border-radius: 22px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  h1 {
+    font-size: 32px;
+  }
+  .theme-btn {
+    width: 100%;
+  }
+  .component {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  h1 {
+    font-size: 27px;
+  }
+  .description {
+    font-size: 13px;
+  }
+  .component h2 {
+    font-size: 18px;
+  }
+}
